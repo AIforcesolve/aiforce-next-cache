@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "start",
-    "build": "echo build ok",
+    "start": "node index.js",
+    "build": "node -e \"process.exit(0)\"",
     "test:cache": "node --test test.js"
   }
 }

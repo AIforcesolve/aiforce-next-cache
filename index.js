@@ -1,15 +1,7 @@
-/**
- * Next.js App Router 고급 캐싱 전략 적용
- * TODO: Implement the challenge starter.
- */
-
-function solve(input) {
-  // BUG: starter returns wrong result
-  return null;
+function cacheKey(route) {
+  return route;
 }
-
-if (require.main === module) {
-  console.log(JSON.stringify({ ok: false, hint: "Implement solve()" }, null, 2));
+function shouldRevalidate(_route) {
+  return true; // BUG: always revalidate
 }
-
-module.exports = { solve };
+module.exports = { cacheKey, shouldRevalidate };

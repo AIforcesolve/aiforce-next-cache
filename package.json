@@ -1,0 +1,10 @@
+{
+  "name": "aiforce-next-cache",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "start",
+    "build": "echo build ok",
+    "test:cache": "node --test test.js"
+  }
+}
